@@ -1,0 +1,9 @@
+{
+  "/api/rounds/route": "app/api/rounds/route.js",
+  "/page": "app/page.js",
+  "/api/sessions/route": "app/api/sessions/route.js",
+  "/icon.png/route": "app/icon.png/route.js",
+  "/api/rounds/[roundId]/qr/route": "app/api/rounds/[roundId]/qr/route.js",
+  "/sessions/[sessionId]/page": "app/sessions/[sessionId]/page.js",
+  "/api/sessions/[sessionId]/route": "app/api/sessions/[sessionId]/route.js"
+}
