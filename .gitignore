@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+
+# local env
+.env.local
+
+# local data
+/data/
+
+# logs
+.next-dev.log
+
+# misc
+.DS_Store
